@@ -1,0 +1,579 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Wrappers">
+      <UniqueIdentifier>{155382aa-81fe-462c-8937-d0fb948402d5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Wrappers\Core">
+      <UniqueIdentifier>{b35a0a80-bc33-4efb-b491-f2ae27ae4c71}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Wrappers\Events &amp; Messages">
+      <UniqueIdentifier>{d4747ecd-27ba-43f4-9391-338b7f32ab4b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Wrappers\Utilities">
+      <UniqueIdentifier>{fad81faa-f52f-4ba1-b93a-94b2371af72d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="App Core">
+      <UniqueIdentifier>{812e3129-9a7e-4450-99bc-1e01f18981cd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game States">
+      <UniqueIdentifier>{929c6766-a868-4f4b-9f78-8d866d1af800}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Entities">
+      <UniqueIdentifier>{2ae81ef9-e641-4a2a-b456-0eb170399a9b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Miscellaneous">
+      <UniqueIdentifier>{a6f3d672-41c0-4c8e-9e79-d20b19dac98f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Messages">
+      <UniqueIdentifier>{d6e8ca7b-ee70-4a39-87fa-824cbdb12d81}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{336306a7-8ce3-4fba-8adf-b22a83b937ec}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\audio">
+      <UniqueIdentifier>{74a8fc1d-7a41-4407-8b52-3ce0dbcaf043}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\graphics">
+      <UniqueIdentifier>{8d558192-7e24-40a9-b709-526209d92534}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Entities\Guns">
+      <UniqueIdentifier>{606b387c-3ecc-4988-915f-71077754af7f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\xml">
+      <UniqueIdentifier>{e9f91d6d-16f8-4c74-9dc4-75756d19aa95}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="TinyXML">
+      <UniqueIdentifier>{3ee1adc8-d283-4242-8d3b-b9ab3dd21872}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Type Managers">
+      <UniqueIdentifier>{ba75f368-e30e-467e-8fc1-df4f67e329c5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="App Core\Utils">
+      <UniqueIdentifier>{174f20f3-4d79-4c32-b0af-9f21af09b7f8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\graphics\vehicles">
+      <UniqueIdentifier>{a5f45d81-1753-49ec-a352-bf95e233caa0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\graphics\weapons">
+      <UniqueIdentifier>{26f292f8-cb96-4a59-acb2-b25919a28c2e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="App Core\Graphics">
+      <UniqueIdentifier>{f1eb3b22-1c7c-4746-80a1-79bb487ef46b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="App Core\Physics">
+      <UniqueIdentifier>{ef318707-2414-45f8-acdd-2bd501820d85}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Entities\playmenu">
+      <UniqueIdentifier>{fafc4ce1-369c-4600-be49-82d1ef7716f0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\graphics\playmenu">
+      <UniqueIdentifier>{f25a10c6-8857-4875-9928-cf5396bbf382}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\graphics\playmenu\circle 1">
+      <UniqueIdentifier>{ddbd862d-e1f0-48ef-8785-ab6c4fbd47e6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\graphics\playmenu\circle 2">
+      <UniqueIdentifier>{ae93e742-0c90-4f13-991d-7b0479b6cbf2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\graphics\playmenu\circle 3">
+      <UniqueIdentifier>{e15cc4ae-fdaa-4e65-9df2-f67c40d07a8f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Entities\Vehicles">
+      <UniqueIdentifier>{d0ccefd6-69a0-4376-aca0-b9212dd4ceaa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\graphics\vehicles\tank">
+      <UniqueIdentifier>{c09481e7-899a-4c75-a047-3125c157691a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Entities\Destructables">
+      <UniqueIdentifier>{f565f8e6-5cd6-49bc-858a-c257c73f5893}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Entities\Buildings">
+      <UniqueIdentifier>{32e4d240-8653-4e0d-8197-396b8ce016d6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\graphics\playmenu\mainmenu">
+      <UniqueIdentifier>{5cb03cbd-0c12-40d0-96ea-aa939457fe58}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="SGD Wrappers\SGD_AudioManager.cpp">
+      <Filter>Wrappers\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="SGD Wrappers\SGD_GraphicsManager.cpp">
+      <Filter>Wrappers\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="SGD Wrappers\SGD_InputManager.cpp">
+      <Filter>Wrappers\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="SGD Wrappers\SGD_Event.cpp">
+      <Filter>Wrappers\Events &amp; Messages</Filter>
+    </ClCompile>
+    <ClCompile Include="SGD Wrappers\SGD_EventManager.cpp">
+      <Filter>Wrappers\Events &amp; Messages</Filter>
+    </ClCompile>
+    <ClCompile Include="SGD Wrappers\SGD_Listener.cpp">
+      <Filter>Wrappers\Events &amp; Messages</Filter>
+    </ClCompile>
+    <ClCompile Include="SGD Wrappers\SGD_Message.cpp">
+      <Filter>Wrappers\Events &amp; Messages</Filter>
+    </ClCompile>
+    <ClCompile Include="SGD Wrappers\SGD_MessageManager.cpp">
+      <Filter>Wrappers\Events &amp; Messages</Filter>
+    </ClCompile>
+    <ClCompile Include="SGD Wrappers\SGD_Geometry.cpp">
+      <Filter>Wrappers\Utilities</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Game.cpp">
+      <Filter>App Core</Filter>
+    </ClCompile>
+    <ClCompile Include="source\WinMain.cpp">
+      <Filter>App Core</Filter>
+    </ClCompile>
+    <ClCompile Include="source\BitmapFont.cpp">
+      <Filter>Miscellaneous</Filter>
+    </ClCompile>
+    <ClCompile Include="source\DestroyEntityMessage.cpp">
+      <Filter>Messages</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Entity.cpp">
+      <Filter>Entities</Filter>
+    </ClCompile>
+    <ClCompile Include="source\EntityManager.cpp">
+      <Filter>Miscellaneous</Filter>
+    </ClCompile>
+    <ClCompile Include="source\GameplayState.cpp">
+      <Filter>Game States</Filter>
+    </ClCompile>
+    <ClCompile Include="source\MainMenuState.cpp">
+      <Filter>Game States</Filter>
+    </ClCompile>
+    <ClCompile Include="source\CellAnimation.cpp">
+      <Filter>Miscellaneous</Filter>
+    </ClCompile>
+    <ClCompile Include="source\AnchorPointAnimation.cpp">
+      <Filter>Miscellaneous</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Input.cpp">
+      <Filter>App Core</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Gun.cpp">
+      <Filter>Entities\Guns</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Guns.cpp">
+      <Filter>Entities\Guns</Filter>
+    </ClCompile>
+    <ClCompile Include="TinyXML\tinystr.cpp">
+      <Filter>TinyXML</Filter>
+    </ClCompile>
+    <ClCompile Include="TinyXML\tinyxml.cpp">
+      <Filter>TinyXML</Filter>
+    </ClCompile>
+    <ClCompile Include="TinyXML\tinyxmlerror.cpp">
+      <Filter>TinyXML</Filter>
+    </ClCompile>
+    <ClCompile Include="TinyXML\tinyxmlparser.cpp">
+      <Filter>TinyXML</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Util.cpp">
+      <Filter>App Core\Utils</Filter>
+    </ClCompile>
+    <ClCompile Include="source\GunManager.cpp">
+      <Filter>Type Managers</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Image.cpp">
+      <Filter>App Core\Graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Spritemap.cpp">
+      <Filter>App Core\Graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="source\VehicleManager.cpp">
+      <Filter>Type Managers</Filter>
+    </ClCompile>
+    <ClCompile Include="source\SelectState.cpp">
+      <Filter>Game States</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Text.cpp">
+      <Filter>App Core\Graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Bullet.cpp">
+      <Filter>Entities\Guns</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Collider.cpp">
+      <Filter>App Core\Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="source\PolygonCollider.cpp">
+      <Filter>App Core\Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="source\CreateBulletMessage.cpp">
+      <Filter>Messages</Filter>
+    </ClCompile>
+    <ClCompile Include="source\MenuCircle.cpp">
+      <Filter>Entities\playmenu</Filter>
+    </ClCompile>
+    <ClCompile Include="source\MenuCircleOne.cpp">
+      <Filter>Entities\playmenu</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Player.cpp">
+      <Filter>Entities\Vehicles</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Vehicle.cpp">
+      <Filter>Entities\Vehicles</Filter>
+    </ClCompile>
+    <ClCompile Include="source\MenuCircleThree.cpp">
+      <Filter>Entities\playmenu</Filter>
+    </ClCompile>
+    <ClCompile Include="source\MenuCircleTwo.cpp">
+      <Filter>Entities\playmenu</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Anim.cpp">
+      <Filter>App Core\Graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Enemy.cpp">
+      <Filter>Entities\Vehicles</Filter>
+    </ClCompile>
+    <ClCompile Include="source\EnemySpawner.cpp">
+      <Filter>Entities\Vehicles</Filter>
+    </ClCompile>
+    <ClCompile Include="source\CreateEnemyMessage.cpp">
+      <Filter>Messages</Filter>
+    </ClCompile>
+    <ClCompile Include="source\OptionsState.cpp">
+      <Filter>Game States</Filter>
+    </ClCompile>
+    <ClCompile Include="source\CreditsState.cpp">
+      <Filter>Game States</Filter>
+    </ClCompile>
+    <ClCompile Include="source\InstructionsState.cpp">
+      <Filter>Game States</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Destructable.cpp">
+      <Filter>Entities\Destructables</Filter>
+    </ClCompile>
+    <ClCompile Include="source\PortalDestroyedMessage.cpp">
+      <Filter>Messages</Filter>
+    </ClCompile>
+    <ClCompile Include="source\ScoreMessage.cpp">
+      <Filter>Messages</Filter>
+    </ClCompile>
+    <ClCompile Include="source\DamageMessage.cpp">
+      <Filter>Messages</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Tank.cpp">
+      <Filter>Entities</Filter>
+    </ClCompile>
+    <ClCompile Include="source\CreateTankMessage.cpp">
+      <Filter>Messages</Filter>
+    </ClCompile>
+    <ClCompile Include="source\TransState.cpp">
+      <Filter>Game States</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="SGD Wrappers\SGD_AudioManager.h">
+      <Filter>Wrappers\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="SGD Wrappers\SGD_GraphicsManager.h">
+      <Filter>Wrappers\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="SGD Wrappers\SGD_InputManager.h">
+      <Filter>Wrappers\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="SGD Wrappers\SGD_Event.h">
+      <Filter>Wrappers\Events &amp; Messages</Filter>
+    </ClInclude>
+    <ClInclude Include="SGD Wrappers\SGD_EventManager.h">
+      <Filter>Wrappers\Events &amp; Messages</Filter>
+    </ClInclude>
+    <ClInclude Include="SGD Wrappers\SGD_Listener.h">
+      <Filter>Wrappers\Events &amp; Messages</Filter>
+    </ClInclude>
+    <ClInclude Include="SGD Wrappers\SGD_Message.h">
+      <Filter>Wrappers\Events &amp; Messages</Filter>
+    </ClInclude>
+    <ClInclude Include="SGD Wrappers\SGD_MessageManager.h">
+      <Filter>Wrappers\Events &amp; Messages</Filter>
+    </ClInclude>
+    <ClInclude Include="SGD Wrappers\SGD_Color.h">
+      <Filter>Wrappers\Utilities</Filter>
+    </ClInclude>
+    <ClInclude Include="SGD Wrappers\SGD_Declarations.h">
+      <Filter>Wrappers\Utilities</Filter>
+    </ClInclude>
+    <ClInclude Include="SGD Wrappers\SGD_Geometry.h">
+      <Filter>Wrappers\Utilities</Filter>
+    </ClInclude>
+    <ClInclude Include="SGD Wrappers\SGD_Handle.h">
+      <Filter>Wrappers\Utilities</Filter>
+    </ClInclude>
+    <ClInclude Include="SGD Wrappers\SGD_HandleManager.h">
+      <Filter>Wrappers\Utilities</Filter>
+    </ClInclude>
+    <ClInclude Include="SGD Wrappers\SGD_HandleManager.hpp">
+      <Filter>Wrappers\Utilities</Filter>
+    </ClInclude>
+    <ClInclude Include="SGD Wrappers\SGD_Key.h">
+      <Filter>Wrappers\Utilities</Filter>
+    </ClInclude>
+    <ClInclude Include="SGD Wrappers\SGD_String.h">
+      <Filter>Wrappers\Utilities</Filter>
+    </ClInclude>
+    <ClInclude Include="source\Game.h">
+      <Filter>App Core</Filter>
+    </ClInclude>
+    <ClInclude Include="source\BitmapFont.h">
+      <Filter>Miscellaneous</Filter>
+    </ClInclude>
+    <ClInclude Include="source\DestroyEntityMessage.h">
+      <Filter>Messages</Filter>
+    </ClInclude>
+    <ClInclude Include="source\Entity.h">
+      <Filter>Entities</Filter>
+    </ClInclude>
+    <ClInclude Include="source\IEntity.h">
+      <Filter>Entities</Filter>
+    </ClInclude>
+    <ClInclude Include="source\EntityManager.h">
+      <Filter>Miscellaneous</Filter>
+    </ClInclude>
+    <ClInclude Include="source\GameplayState.h">
+      <Filter>Game States</Filter>
+    </ClInclude>
+    <ClInclude Include="source\IGameState.h">
+      <Filter>Game States</Filter>
+    </ClInclude>
+    <ClInclude Include="source\MainMenuState.h">
+      <Filter>Game States</Filter>
+    </ClInclude>
+    <ClInclude Include="source\MessageID.h">
+      <Filter>Messages</Filter>
+    </ClInclude>
+    <ClInclude Include="source\AnchorPointAnimation.h">
+      <Filter>Miscellaneous</Filter>
+    </ClInclude>
+    <ClInclude Include="source\CellAnimation.h">
+      <Filter>Miscellaneous</Filter>
+    </ClInclude>
+    <ClInclude Include="source\Input.h">
+      <Filter>App Core</Filter>
+    </ClInclude>
+    <ClInclude Include="source\Gun.h">
+      <Filter>Entities\Guns</Filter>
+    </ClInclude>
+    <ClInclude Include="source\Guns.h">
+      <Filter>Entities\Guns</Filter>
+    </ClInclude>
+    <ClInclude Include="TinyXML\tinystr.h">
+      <Filter>TinyXML</Filter>
+    </ClInclude>
+    <ClInclude Include="TinyXML\tinyxml.h">
+      <Filter>TinyXML</Filter>
+    </ClInclude>
+    <ClInclude Include="source\Util.h">
+      <Filter>App Core\Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="source\Graphic.h">
+      <Filter>App Core\Graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="source\GunManager.h">
+      <Filter>Type Managers</Filter>
+    </ClInclude>
+    <ClInclude Include="source\Image.h">
+      <Filter>App Core\Graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="source\Spritemap.h">
+      <Filter>App Core\Graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="source\VehicleManager.h">
+      <Filter>Type Managers</Filter>
+    </ClInclude>
+    <ClInclude Include="source\SelectState.h">
+      <Filter>Game States</Filter>
+    </ClInclude>
+    <ClInclude Include="source\Text.h">
+      <Filter>App Core\Graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="source\Bullet.h">
+      <Filter>Entities\Guns</Filter>
+    </ClInclude>
+    <ClInclude Include="source\Collider.h">
+      <Filter>App Core\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="source\PolygonCollider.h">
+      <Filter>App Core\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="source\CreateBulletMessage.h">
+      <Filter>Messages</Filter>
+    </ClInclude>
+    <ClInclude Include="source\MenuCircle.h">
+      <Filter>Entities\playmenu</Filter>
+    </ClInclude>
+    <ClInclude Include="source\MenuCircleOne.h">
+      <Filter>Entities\playmenu</Filter>
+    </ClInclude>
+    <ClInclude Include="source\Player.h">
+      <Filter>Entities\Vehicles</Filter>
+    </ClInclude>
+    <ClInclude Include="source\Vehicle.h">
+      <Filter>Entities\Vehicles</Filter>
+    </ClInclude>
+    <ClInclude Include="source\MenuCircleThree.h">
+      <Filter>Entities\playmenu</Filter>
+    </ClInclude>
+    <ClInclude Include="source\MenuCircleTwo.h">
+      <Filter>Entities\playmenu</Filter>
+    </ClInclude>
+    <ClInclude Include="source\Anim.h">
+      <Filter>App Core\Graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="source\Enemy.h">
+      <Filter>Entities\Vehicles</Filter>
+    </ClInclude>
+    <ClInclude Include="source\EnemySpawner.h">
+      <Filter>Entities\Vehicles</Filter>
+    </ClInclude>
+    <ClInclude Include="source\CreateEnemyMessage.h">
+      <Filter>Messages</Filter>
+    </ClInclude>
+    <ClInclude Include="source\OptionsState.h">
+      <Filter>Game States</Filter>
+    </ClInclude>
+    <ClInclude Include="source\CreditsState.h">
+      <Filter>Game States</Filter>
+    </ClInclude>
+    <ClInclude Include="source\InstructionsState.h">
+      <Filter>Game States</Filter>
+    </ClInclude>
+    <ClInclude Include="source\Destructable.h">
+      <Filter>Entities\Destructables</Filter>
+    </ClInclude>
+    <ClInclude Include="source\PortalDestroyedMessage.h">
+      <Filter>Messages</Filter>
+    </ClInclude>
+    <ClInclude Include="source\ScoreMessage.h">
+      <Filter>Messages</Filter>
+    </ClInclude>
+    <ClInclude Include="source\Tags.h">
+      <Filter>Entities</Filter>
+    </ClInclude>
+    <ClInclude Include="source\DamageMessage.h">
+      <Filter>Messages</Filter>
+    </ClInclude>
+    <ClInclude Include="source\Tank.h">
+      <Filter>Entities</Filter>
+    </ClInclude>
+    <ClInclude Include="source\CreateTankMessage.h">
+      <Filter>Messages</Filter>
+    </ClInclude>
+    <ClInclude Include="source\TransState.h">
+      <Filter>Game States</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Media Include="resource\audio\background_music.mp3">
+      <Filter>Resource Files\audio</Filter>
+    </Media>
+    <Media Include="resource\audio\car_hurt.mp3">
+      <Filter>Resource Files\audio</Filter>
+    </Media>
+    <Media Include="resource\audio\player_lost.mp3">
+      <Filter>Resource Files\audio</Filter>
+    </Media>
+    <Media Include="resource\audio\player_win.mp3">
+      <Filter>Resource Files\audio</Filter>
+    </Media>
+    <Media Include="resource\audio\motor_idling.wav">
+      <Filter>Resource Files\audio</Filter>
+    </Media>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="resource\graphics\font.gif">
+      <Filter>Resource Files\graphics</Filter>
+    </Image>
+    <Image Include="resource\graphics\level.png">
+      <Filter>Resource Files\graphics</Filter>
+    </Image>
+    <Image Include="resource\graphics\vehicles\car2\car2.png">
+      <Filter>Resource Files\graphics\vehicles</Filter>
+    </Image>
+    <Image Include="resource\graphics\vehicles\car3\car3.png">
+      <Filter>Resource Files\graphics\vehicles</Filter>
+    </Image>
+    <Image Include="resource\graphics\vehicles\car1\car1.png">
+      <Filter>Resource Files\graphics\vehicles</Filter>
+    </Image>
+    <Image Include="resource\graphics\vehicles\bike3\bike3.png">
+      <Filter>Resource Files\graphics\vehicles</Filter>
+    </Image>
+    <Image Include="resource\graphics\vehicles\bike2\bike2.png">
+      <Filter>Resource Files\graphics\vehicles</Filter>
+    </Image>
+    <Image Include="resource\graphics\vehicles\bike1\bike1.png">
+      <Filter>Resource Files\graphics\vehicles</Filter>
+    </Image>
+    <Image Include="resource\graphics\weapons\bullet_blue.png">
+      <Filter>Resource Files\graphics\weapons</Filter>
+    </Image>
+    <Image Include="resource\graphics\weapons\bullet_orange.png">
+      <Filter>Resource Files\graphics\weapons</Filter>
+    </Image>
+    <Image Include="resource\graphics\weapons\bullet_yellow.png">
+      <Filter>Resource Files\graphics\weapons</Filter>
+    </Image>
+    <Image Include="resource\graphics\weapons\lasergun.png">
+      <Filter>Resource Files\graphics\weapons</Filter>
+    </Image>
+    <Image Include="resource\graphics\weapons\missile.png">
+      <Filter>Resource Files\graphics\weapons</Filter>
+    </Image>
+    <Image Include="resource\graphics\weapons\rocketlauncher.png">
+      <Filter>Resource Files\graphics\weapons</Filter>
+    </Image>
+    <Image Include="resource\graphics\weapons\turret.png">
+      <Filter>Resource Files\graphics\weapons</Filter>
+    </Image>
+    <Image Include="resource\graphics\playmenu\innercircle.png">
+      <Filter>Resource Files\graphics\playmenu</Filter>
+    </Image>
+    <Image Include="resource\graphics\playmenu\circle 1\circle1_bright.png">
+      <Filter>Resource Files\graphics\playmenu\circle 1</Filter>
+    </Image>
+    <Image Include="resource\graphics\playmenu\circle 1\circle1_dim.png">
+      <Filter>Resource Files\graphics\playmenu\circle 1</Filter>
+    </Image>
+    <Image Include="resource\graphics\playmenu\circle 2\circle2_bright.png">
+      <Filter>Resource Files\graphics\playmenu\circle 2</Filter>
+    </Image>
+    <Image Include="resource\graphics\playmenu\circle 2\circle2_dim.png">
+      <Filter>Resource Files\graphics\playmenu\circle 2</Filter>
+    </Image>
+    <Image Include="resource\graphics\playmenu\circle 3\circle_bright.png">
+      <Filter>Resource Files\graphics\playmenu\circle 3</Filter>
+    </Image>
+    <Image Include="resource\graphics\playmenu\circle 3\circle3_dim.png">
+      <Filter>Resource Files\graphics\playmenu\circle 3</Filter>
+    </Image>
+    <Image Include="resource\graphics\playmenu\arrow.png">
+      <Filter>Resource Files\graphics\playmenu</Filter>
+    </Image>
+    <Image Include="resource\graphics\transition.png">
+      <Filter>Resource Files\graphics</Filter>
+    </Image>
+    <Image Include="resource\graphics\vehicles\tank\body.png">
+      <Filter>Resource Files\graphics\vehicles\tank</Filter>
+    </Image>
+    <Image Include="resource\graphics\vehicles\tank\gun.png">
+      <Filter>Resource Files\graphics\vehicles\tank</Filter>
+    </Image>
+    <Image Include="resource\graphics\vehicles\tank\turrets.png">
+      <Filter>Resource Files\graphics\vehicles\tank</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <Xml Include="resource\xml\guns.xml">
+      <Filter>Resource Files\xml</Filter>
+    </Xml>
+    <Xml Include="resource\xml\vehicles.xml">
+      <Filter>Resource Files\xml</Filter>
+    </Xml>
+  </ItemGroup>
+</Project>

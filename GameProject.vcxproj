@@ -1,0 +1,256 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="12.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{F471A53C-84A8-4364-943F-4A0961280132}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <RootNamespace>GameProject</RootNamespace>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="SGD Project Properties.props" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="SGD Project Properties.props" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <PrecompiledHeader>
+      </PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <SDLCheck>true</SDLCheck>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>
+      </PrecompiledHeader>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <SDLCheck>true</SDLCheck>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="SGD Wrappers\SGD_AudioManager.cpp" />
+    <ClCompile Include="SGD Wrappers\SGD_Event.cpp" />
+    <ClCompile Include="SGD Wrappers\SGD_EventManager.cpp" />
+    <ClCompile Include="SGD Wrappers\SGD_Geometry.cpp" />
+    <ClCompile Include="SGD Wrappers\SGD_GraphicsManager.cpp" />
+    <ClCompile Include="SGD Wrappers\SGD_InputManager.cpp" />
+    <ClCompile Include="SGD Wrappers\SGD_Listener.cpp" />
+    <ClCompile Include="SGD Wrappers\SGD_Message.cpp" />
+    <ClCompile Include="SGD Wrappers\SGD_MessageManager.cpp" />
+    <ClCompile Include="source\AnchorPointAnimation.cpp" />
+    <ClCompile Include="source\Anim.cpp" />
+    <ClCompile Include="source\BitmapFont.cpp" />
+    <ClCompile Include="source\Bullet.cpp" />
+    <ClCompile Include="source\CellAnimation.cpp" />
+    <ClCompile Include="source\Collider.cpp" />
+    <ClCompile Include="source\CreateBulletMessage.cpp" />
+    <ClCompile Include="source\CreateEnemyMessage.cpp" />
+    <ClCompile Include="source\CreateTankMessage.cpp" />
+    <ClCompile Include="source\CreditsState.cpp" />
+    <ClCompile Include="source\DamageMessage.cpp" />
+    <ClCompile Include="source\DestroyEntityMessage.cpp" />
+    <ClCompile Include="source\Destructable.cpp" />
+    <ClCompile Include="source\Enemy.cpp" />
+    <ClCompile Include="source\EnemySpawner.cpp" />
+    <ClCompile Include="source\Entity.cpp" />
+    <ClCompile Include="source\EntityManager.cpp" />
+    <ClCompile Include="source\Game.cpp" />
+    <ClCompile Include="source\GameplayState.cpp" />
+    <ClCompile Include="source\Gun.cpp" />
+    <ClCompile Include="source\GunManager.cpp" />
+    <ClCompile Include="source\Guns.cpp" />
+    <ClCompile Include="source\Image.cpp" />
+    <ClCompile Include="source\Input.cpp" />
+    <ClCompile Include="source\InstructionsState.cpp" />
+    <ClCompile Include="source\MainMenuState.cpp" />
+    <ClCompile Include="source\MenuCircle.cpp" />
+    <ClCompile Include="source\MenuCircleOne.cpp" />
+    <ClCompile Include="source\MenuCircleThree.cpp" />
+    <ClCompile Include="source\MenuCircleTwo.cpp" />
+    <ClCompile Include="source\OptionsState.cpp" />
+    <ClCompile Include="source\Player.cpp" />
+    <ClCompile Include="source\PolygonCollider.cpp" />
+    <ClCompile Include="source\PortalDestroyedMessage.cpp" />
+    <ClCompile Include="source\ScoreMessage.cpp" />
+    <ClCompile Include="source\SelectState.cpp" />
+    <ClCompile Include="source\Spritemap.cpp" />
+    <ClCompile Include="source\Tank.cpp" />
+    <ClCompile Include="source\Text.cpp" />
+    <ClCompile Include="source\TransState.cpp" />
+    <ClCompile Include="source\Vehicle.cpp" />
+    <ClCompile Include="source\Util.cpp" />
+    <ClCompile Include="source\VehicleManager.cpp" />
+    <ClCompile Include="source\WinMain.cpp" />
+    <ClCompile Include="TinyXML\tinystr.cpp" />
+    <ClCompile Include="TinyXML\tinyxml.cpp" />
+    <ClCompile Include="TinyXML\tinyxmlerror.cpp" />
+    <ClCompile Include="TinyXML\tinyxmlparser.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="SGD Wrappers\SGD_AudioManager.h" />
+    <ClInclude Include="SGD Wrappers\SGD_Color.h" />
+    <ClInclude Include="SGD Wrappers\SGD_Declarations.h" />
+    <ClInclude Include="SGD Wrappers\SGD_Event.h" />
+    <ClInclude Include="SGD Wrappers\SGD_EventManager.h" />
+    <ClInclude Include="SGD Wrappers\SGD_Geometry.h" />
+    <ClInclude Include="SGD Wrappers\SGD_GraphicsManager.h" />
+    <ClInclude Include="SGD Wrappers\SGD_Handle.h" />
+    <ClInclude Include="SGD Wrappers\SGD_HandleManager.h" />
+    <ClInclude Include="SGD Wrappers\SGD_HandleManager.hpp" />
+    <ClInclude Include="SGD Wrappers\SGD_InputManager.h" />
+    <ClInclude Include="SGD Wrappers\SGD_Key.h" />
+    <ClInclude Include="SGD Wrappers\SGD_Listener.h" />
+    <ClInclude Include="SGD Wrappers\SGD_Message.h" />
+    <ClInclude Include="SGD Wrappers\SGD_MessageManager.h" />
+    <ClInclude Include="SGD Wrappers\SGD_String.h" />
+    <ClInclude Include="source\AnchorPointAnimation.h" />
+    <ClInclude Include="source\Anim.h" />
+    <ClInclude Include="source\BitmapFont.h" />
+    <ClInclude Include="source\Bullet.h" />
+    <ClInclude Include="source\CellAnimation.h" />
+    <ClInclude Include="source\Collider.h" />
+    <ClInclude Include="source\CreateBulletMessage.h" />
+    <ClInclude Include="source\CreateEnemyMessage.h" />
+    <ClInclude Include="source\CreateTankMessage.h" />
+    <ClInclude Include="source\CreditsState.h" />
+    <ClInclude Include="source\DamageMessage.h" />
+    <ClInclude Include="source\DestroyEntityMessage.h" />
+    <ClInclude Include="source\Destructable.h" />
+    <ClInclude Include="source\Enemy.h" />
+    <ClInclude Include="source\EnemySpawner.h" />
+    <ClInclude Include="source\Entity.h" />
+    <ClInclude Include="source\EntityManager.h" />
+    <ClInclude Include="source\Game.h" />
+    <ClInclude Include="source\GameplayState.h" />
+    <ClInclude Include="source\Graphic.h" />
+    <ClInclude Include="source\Gun.h" />
+    <ClInclude Include="source\GunManager.h" />
+    <ClInclude Include="source\Guns.h" />
+    <ClInclude Include="source\IEntity.h" />
+    <ClInclude Include="source\IGameState.h" />
+    <ClInclude Include="source\Image.h" />
+    <ClInclude Include="source\Input.h" />
+    <ClInclude Include="source\InstructionsState.h" />
+    <ClInclude Include="source\MainMenuState.h" />
+    <ClInclude Include="source\MenuCircle.h" />
+    <ClInclude Include="source\MenuCircleOne.h" />
+    <ClInclude Include="source\MenuCircleThree.h" />
+    <ClInclude Include="source\MenuCircleTwo.h" />
+    <ClInclude Include="source\MessageID.h" />
+    <ClInclude Include="source\OptionsState.h" />
+    <ClInclude Include="source\Player.h" />
+    <ClInclude Include="source\PolygonCollider.h" />
+    <ClInclude Include="source\PortalDestroyedMessage.h" />
+    <ClInclude Include="source\ScoreMessage.h" />
+    <ClInclude Include="source\SelectState.h" />
+    <ClInclude Include="source\Spritemap.h" />
+    <ClInclude Include="source\Tags.h" />
+    <ClInclude Include="source\Tank.h" />
+    <ClInclude Include="source\Text.h" />
+    <ClInclude Include="source\TransState.h" />
+    <ClInclude Include="source\Vehicle.h" />
+    <ClInclude Include="source\Util.h" />
+    <ClInclude Include="source\VehicleManager.h" />
+    <ClInclude Include="TinyXML\tinystr.h" />
+    <ClInclude Include="TinyXML\tinyxml.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Media Include="resource\audio\background_music.mp3" />
+    <Media Include="resource\audio\car_hurt.mp3" />
+    <Media Include="resource\audio\motor_idling.wav" />
+    <Media Include="resource\audio\player_lost.mp3" />
+    <Media Include="resource\audio\player_win.mp3" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="resource\graphics\font.gif" />
+    <Image Include="resource\graphics\level.png" />
+    <Image Include="resource\graphics\playmenu\arrow.png" />
+    <Image Include="resource\graphics\playmenu\circle 1\circle1_bright.png" />
+    <Image Include="resource\graphics\playmenu\circle 1\circle1_dim.png" />
+    <Image Include="resource\graphics\playmenu\circle 2\circle2_bright.png" />
+    <Image Include="resource\graphics\playmenu\circle 2\circle2_dim.png" />
+    <Image Include="resource\graphics\playmenu\circle 3\circle3_dim.png" />
+    <Image Include="resource\graphics\playmenu\circle 3\circle_bright.png" />
+    <Image Include="resource\graphics\playmenu\innercircle.png" />
+    <Image Include="resource\graphics\transition.png" />
+    <Image Include="resource\graphics\vehicles\bike1\bike1.png" />
+    <Image Include="resource\graphics\vehicles\bike2\bike2.png" />
+    <Image Include="resource\graphics\vehicles\bike3\bike3.png" />
+    <Image Include="resource\graphics\vehicles\car1\car1.png" />
+    <Image Include="resource\graphics\vehicles\car2\car2.png" />
+    <Image Include="resource\graphics\vehicles\car3\car3.png" />
+    <Image Include="resource\graphics\vehicles\tank\body.png" />
+    <Image Include="resource\graphics\vehicles\tank\gun.png" />
+    <Image Include="resource\graphics\vehicles\tank\turrets.png" />
+    <Image Include="resource\graphics\weapons\bullet_blue.png" />
+    <Image Include="resource\graphics\weapons\bullet_orange.png" />
+    <Image Include="resource\graphics\weapons\bullet_yellow.png" />
+    <Image Include="resource\graphics\weapons\lasergun.png" />
+    <Image Include="resource\graphics\weapons\missile.png" />
+    <Image Include="resource\graphics\weapons\rocketlauncher.png" />
+    <Image Include="resource\graphics\weapons\turret.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Xml Include="resource\xml\guns.xml">
+      <SubType>Designer</SubType>
+    </Xml>
+    <Xml Include="resource\xml\vehicles.xml">
+      <SubType>Designer</SubType>
+    </Xml>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Vehicles>
+  <Vehicle
+    name="Buttercup" maxspeed="20" idlespeed="10" turnamount="3"
+    
+    texture="car1/be_car1.png"
+    
+    width="64" height="36" originx="15" originy="18"
+    >
+  </Vehicle>
+  <Vehicle
+    name="Fresh Spin" maxspeed="18" idlespeed="9" turnamount="3.4"
+    
+    texture="car2/be_car2.png"
+    
+    width="64" height="36" originx="15" originy="18"
+    >
+  </Vehicle>
+  <Vehicle
+    name="Lightspeed" maxspeed="26" idlespeed="13" turnamount="2.7"
+      
+    texture="car3/be_car3.png"
+      
+    width="61" height="34" originx="14" originy="17"
+    >
+  </Vehicle>
+  
+  
+  <Vehicle
+    name="CBR" maxspeed="18" idlespeed="9" turnamount="3.3"
+    
+    texture="bike1/be_bike1.png"
+      
+    width="44" height="32" originx="10" originy="16"
+    >
+  </Vehicle>
+  <Vehicle
+    name="Yeller" maxspeed="16" idlespeed="8" turnamount="3.6"
+      
+    texture="bike2/be_bike2.png"
+      
+    width="43" height="32" originx="9" originy="16"
+    >
+  </Vehicle>
+  <Vehicle
+    name="iFunction" maxspeed="22" idlespeed="11" turnamount="3.9"
+      
+    texture="bike3/be_bike3.png"
+      
+    width="43" height="30" originx="9" originy="15"
+    >
+  </Vehicle>
+</Vehicles>

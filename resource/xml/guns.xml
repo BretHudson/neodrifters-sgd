@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Guns>
+  <Gun
+      name="Turret" reload="7" alternate="0" automatic="1"
+      
+      texture="be_turret.png"
+      
+      width="23" height="9"
+      >
+    <Bullet
+      speed="35" explosive="0" life="45" homing="0" damage="15"
+      
+      texture="be_bullet_blue.png" animated="1"
+      
+      width="20" height="8"
+      >
+    </Bullet>
+    <Bullet
+      speed="35" explosive="0" life="45" homing="0" damage="15"
+      
+      texture="be_bullet_yellow.png" animated="1"
+      
+      width="20" height="8"
+      >
+    </Bullet>
+    <Bullet
+      speed="35" explosive="0" life="45" homing="0" damage="15"
+      
+      texture="be_bullet_orange.png" animated="1"
+      
+      width="20" height="8"
+      >
+    </Bullet>
+  </Gun>
+  <Gun
+    name="Laser" reload="10" alternate="0" automatic="0"
+    
+    texture="be_lasergun.png"
+    
+    width="20" height="13"
+    >
+    <Bullet
+      speed="0" explosive="0" life="1" homing="0"
+      
+      texture="be_bullet_blue.png" animated="0"
+      
+      width="20" height="8"
+      >
+    </Bullet>
+  </Gun>
+  <Gun
+    name="Rocket Launcher" reload="16" alternate="1" automatic="0"
+    
+    texture="be_rocketlauncher.png"
+    
+    width="18" height="11"
+    >
+    <Bullet
+      speed="22" explosive="1" life="650" homing="1" damage="35"
+      
+      texture="be_missile.png" animated="0"
+      
+      width="11" height="9"
+      >
+    </Bullet>
+  </Gun>
+</Guns>
